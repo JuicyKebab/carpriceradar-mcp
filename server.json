@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.JuicyKebab/carpriceradar-mcp",
-  "description": "Airport car-rental fees and pickup logistics (concession/facility charges, peak season, climate, drive distances) for 50+ airports, via MCP.",
+  "description": "Airport car-rental fees and pickup logistics for 50+ airports, via MCP.",
   "version": "1.0.0",
   "repository": {
     "url": "https://github.com/JuicyKebab/carpriceradar-mcp",
