@@ -1,5 +1,7 @@
 # CarPriceRadar MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/juicykebab/carpriceradar-mcp)](https://m8ven.ai/mcp/juicykebab/carpriceradar-mcp?s=readme)
+
 A hosted [Model Context Protocol](https://modelcontextprotocol.io/) server that gives AI assistants live access to airport car-rental logistics: on-airport fees, concession/customer-facility charges, peak season, climate, and drive distances — the real pickup details booking pages skip.
 
 Data from [CarPriceRadar](https://carpriceradar.com) — 50+ airports across the US, UK and Europe.
